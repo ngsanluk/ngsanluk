@@ -29,6 +29,6 @@
 ### Tech Learning Resources
 
 - 🌐 Learning Latest Tech - [https://training.imagenation.com.hk/#learn](https://training.imagenation.com.hk/#learn)
-- 🌐 Learn Coding - <https://www.sunnyng.com.hk>
-- ▶️ YouTube Channel - <https://www.youtube.com/@inclasshk>
+- 🌐 Learn Coding - [https://www.sunnyng.com.hk](https://www.sunnyng.com.hk)
+- ▶️ YouTube Channel - [https://www.youtube.com/@inclasshk](https://www.youtube.com/@LearnWithSunnyNg)
 - Learning Interactive Data Analysis - <https://observablehq.com/@image-nation>
